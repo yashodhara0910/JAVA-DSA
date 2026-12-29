@@ -6,6 +6,7 @@ leetcode problem solving using java
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0414-third-maximum-number](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0414-third-maximum-number) |
 | [1480-running-sum-of-1d-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
@@ -19,6 +20,7 @@ leetcode problem solving using java
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0344-reverse-string](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0344-reverse-string) |
 ## String
 |  |
