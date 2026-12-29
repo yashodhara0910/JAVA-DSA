@@ -16,4 +16,12 @@ leetcode problem solving using java
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0414-third-maximum-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
