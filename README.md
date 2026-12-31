@@ -7,6 +7,7 @@ leetcode problem solving using java
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0414-third-maximum-number](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0414-third-maximum-number) |
 | [1480-running-sum-of-1d-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
@@ -21,9 +22,14 @@ leetcode problem solving using java
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0344-reverse-string) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0344-reverse-string) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
