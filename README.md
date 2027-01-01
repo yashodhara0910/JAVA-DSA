@@ -6,6 +6,7 @@ leetcode problem solving using java
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0414-third-maximum-number](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0414-third-maximum-number) |
@@ -32,4 +33,8 @@ leetcode problem solving using java
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
