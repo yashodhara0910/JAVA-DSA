@@ -12,6 +12,7 @@ leetcode problem solving using java
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/yashodhara0910/JAVA-DSA/tree/master/0485-max-consecutive-ones) |
 | [1480-running-sum-of-1d-array](https://github.com/yashodhara0910/JAVA-DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
